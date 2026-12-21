@@ -1,0 +1,2655 @@
+
+===== Formato_A1_Ficha_y_Roles.docx =====
+INSTITUTO SUPERIOR TECNOLÃ“GICO DE TURISMO Y PATRIMONIO YAVIRAC
+FORMATO A1 Â· FICHA DEL PROYECTO Y ROLES
+Proyecto: Â¿En quÃ© bus vas vos ve? Â· MetodologÃ­as de Desarrollo de Software Â· PerÃ­odo 2026-2
+
+1. Datos Generales
+Campo
+Detalle
+Nombre del proyecto
+Â¿En quÃ© bus vas vos ve? â€” Movilidad, tarifas y seguridad en el transporte pÃºblico de Quito
+InstituciÃ³n / Carrera
+Instituto Superior TecnolÃ³gico de Turismo y Patrimonio Yavirac â€” Desarrollo de Software
+Asignatura / PerÃ­odo
+MetodologÃ­as de Desarrollo de Software Â· PerÃ­odo 2026-2 Â· Segundo Parcial
+Docente
+MSc. Diego YÃ¡nez
+Fecha lÃ­mite de entrega
+Lunes 21 de diciembre de 2026, 23:59 (aula virtual Moodle)
+Corredor piloto MVP
+Parque InglÃ©s â€“ La MarÃ­n (conexiÃ³n bus urbano, Metro, TrolebÃºs y EcovÃ­a)
+Enlace repositorio GitHub
+https://github.com/equipo-yavirac/en-que-bus-vas-vos-ve (actualizar con URL pÃºblica real antes de subir)
+Enlace tablero Kanban/Scrum
+https://trello.com/invite/b/6b274b11b9d7f1309ce30bff/ATTIa9a8a2408b1e3c99486f0698341bf6d0911AA119/investigacion (tablero Trello del proyecto)
+
+2. Integrantes, Roles y Responsabilidades
+Integrante
+Rol Scrum / TÃ©cnico
+Horario de trabajo
+Responsabilidades Clave
+Calixto Carrera
+Product Owner / QA y DocumentaciÃ³n
+120 h ($720)
+PriorizaciÃ³n del Product Backlog, criterios de aceptaciÃ³n, anÃ¡lisis financiero (05), validaciÃ³n de encuesta y redacciÃ³n del informe final.
+Diego Pilataxi
+Scrum Master / Backend y Seguridad
+120 h ($720)
+FacilitaciÃ³n de ceremonias Scrum, seguimiento Kanban/WIP, diseÃ±o de API REST, base de datos PostGIS y cumplimiento LOPDP.
+Emilio Sandoval
+LÃ­der TÃ©cnico / Frontend, UX y DevOps
+120 h ($720)
+Prototipo interactivo (6 pantallas), diagramas UML/PlantUML, pruebas TDD (motor de tarifas), arquitectura y despliegue.
+
+3. Compromiso de Trabajo y Canales de ComunicaciÃ³n
+El equipo acuerda reunirse dos veces por semana (seguimiento Ã¡gil de 20 minutos los lunes y miÃ©rcoles, mÃ¡s ceremonia de cierre cada dos semanas), mantener actualizado el tablero Kanban con lÃ­mites WIP (Por hacer / En progreso mÃ¡x. 3 / RevisiÃ³n mÃ¡x. 2 / Hecho), realizar commits incrementales por cada integrante en GitHub y responder revisiones de cÃ³digo en menos de 24 horas.
+Firmas de Responsabilidad
+Los integrantes declaramos que la informaciÃ³n contenida en este formato refleja el trabajo del equipo para la entrega final del perÃ­odo 2026-2. (Imprimir o firmar digitalmente antes de subir al aula virtual).
+Calixto Carrera
+Product Owner / QA y Doc.
+Diego Pilataxi
+Scrum Master / Backend y LOPDP
+Emilio Sandoval
+LÃ­der TÃ©cnico / Frontend, UX y DevOps
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+===== Formato_A2_Bitacora_y_Actas.docx =====
+INSTITUTO SUPERIOR TECNOLÃ“GICO DE TURISMO Y PATRIMONIO YAVIRAC
+FORMATO A2 Â· BITÃCORA DE TRABAJO Y ACTAS
+Proyecto: Â¿En quÃ© bus vas vos ve? Â· Evidencia de seguimiento metodolÃ³gico (Scrumban + XP)
+
+1. Registro de BitÃ¡cora del Semestre (Resumen)
+Semana / Fecha
+Actividad / Ceremonia
+Participantes
+Decisiones / Avances Logrados
+Bloqueos / MitigaciÃ³n
+Sem. 1â€“2 (sep. 2026)
+DefiniciÃ³n de problemÃ¡tica y encuesta
+Calixto, Diego, Emilio
+SelecciÃ³n del tema transporte pÃºblico Quito y fuentes oficiales (AMT, Metro, Primicias).
+Ninguno.
+Sem. 3â€“4 (oct. 2026)
+ComparaciÃ³n metodolÃ³gica y Entrega 1
+Calixto, Diego, Emilio
+ElecciÃ³n de Scrumban + XP; redacciÃ³n de RF-01..RF-23, RNF-01..RNF-10 y RN-01..RN-05.
+Datos abiertos limitados -&gt; corredor piloto.
+Sem. 5â€“6 (oct.â€“nov.)
+Sprint 1: Arquitectura y Backlog
+Calixto, Diego, Emilio
+18 HU priorizadas MoSCoW, esquema PostgreSQL+PostGIS y definiciÃ³n de DoD.
+Alcance amplio -&gt; priorizar MVP.
+Sem. 7 (nov. 2026)
+Tablero Kanban + PrÃ¡cticas XP
+Diego, Emilio, Calixto
+ConfiguraciÃ³n WIP (3 en curso, 2 revisiÃ³n); TDD del motor de tarifas y sesiÃ³n Pair Programming.
+Prueba inicial en rojo -&gt; corregida RN-02.
+Sem. 8 (nov. 2026)
+UML con PlantUML + IA y Prototipo
+Emilio, Calixto, Diego
+3 diagramas .puml corregidos tras revisiÃ³n crÃ­tica y prototipo de 6 pantallas.
+IA omitiÃ³ LOPDP y SMS -&gt; corregido.
+Sem. 9â€“12 (nov.â€“dic.)
+Sprint 3â€“4 y pruebas integradas
+Calixto, Diego, Emilio
+IntegraciÃ³n QR simulado, reportes comunitarios y suite de 8 pruebas automatizadas.
+API SMS sin cuenta paga -&gt; modo simulado.
+Sem. 13â€“16 (dic. 2026)
+EvaluaciÃ³n financiera y cierre
+Calixto, Diego, Emilio
+ReconciliaciÃ³n Modelo B, plan Excel con fÃ³rmulas vivas, verificaciÃ³n FonQuito/BanEcuador.
+RevisiÃ³n final de firmas y subida a Moodle.
+
+2. Actas del Sprint 2 Simulado (2 semanas Â· Capacidad 60 h Â· 21 SP)
+Evento Scrum
+Hallazgos y Acuerdos Principales
+Responsables
+Sprint Planning
+(DÃ­a 1)
+Objetivo: completar planificaciÃ³n de ruta bÃ¡sica, cÃ¡lculo de tarifa con trasbordo (RN-02) y flujo de botÃ³n de pÃ¡nico. Historias comprometidas: HU-01 (5), HU-02 (5), HU-03 (5), HU-06 (3), HU-11 (3) = 21 SP.
+PO: Calixto
+SM: Diego
+Dev: Emilio
+Daily Scrum
+(DÃ­a 5)
+Avance: 8/21 SP cerrados. Bloqueo: la API de SMS para respaldo offline (RNF-10) requiere verificaciÃ³n bancaria. DecisiÃ³n: implementar adaptador simulado en el MVP y documentar Twilio para producciÃ³n.
+Diego (bloqueo)
+Emilio (adaptador)
+Sprint Review
+(DÃ­a 10)
+Incremento demostrado: buscador de corredor Parque InglÃ©sâ€“La MarÃ­n, motor tarifario con 8/8 pruebas unitarias verdes y pantalla de alerta de pÃ¡nico con confirmaciÃ³n de 2 segundos. 21/21 SP aceptados segÃºn DoD.
+Calixto (acepta)
+Equipo completo
+Retrospectiva
+(DÃ­a 10)
+QuÃ© saliÃ³ bien: TDD evitÃ³ errores de borde en trasbordos &gt;90 min. QuÃ© mejorar: actualizar la tabla de costos con valores exactos ($1.095 vs $1.100). AcciÃ³n: unificar fuente Ãºnica de verdad entre Excel y PDF.
+Todo el equipo
+
+Firmas de Responsabilidad
+Los integrantes declaramos que la informaciÃ³n contenida en este formato refleja el trabajo del equipo para la entrega final del perÃ­odo 2026-2. (Imprimir o firmar digitalmente antes de subir al aula virtual).
+Calixto Carrera
+Product Owner / QA y Doc.
+Diego Pilataxi
+Scrum Master / Backend y LOPDP
+Emilio Sandoval
+LÃ­der TÃ©cnico / Frontend, UX y DevOps
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+===== Formato_A3_Registro_Uso_IA.docx =====
+INSTITUTO SUPERIOR TECNOLÃ“GICO DE TURISMO Y PATRIMONIO YAVIRAC
+FORMATO A3 Â· DECLARACIÃ“N Y REGISTRO DE USO DE IA
+Proyecto: Â¿En quÃ© bus vas vos ve? Â· Cumplimiento de integridad acadÃ©mica Â· PerÃ­odo 2026-2
+
+1. DeclaraciÃ³n de Integridad AcadÃ©mica
+El equipo declara de forma transparente el uso de herramientas de Inteligencia Artificial como apoyo tÃ©cnico y documental durante el semestre, de acuerdo con la secciÃ³n 1 de la GuÃ­a de Entrega Final. Toda salida generada por IA fue revisada, contrastada con fuentes oficiales y/o corregida por los integrantes antes de incorporarse al repositorio o al informe final.
+2. Registro Detallado de Uso de IA
+Fecha / Fase
+Herramienta IA
+PropÃ³sito / Prompt Resumido
+QuÃ© generÃ³ la IA
+RevisiÃ³n y CorrecciÃ³n del Equipo
+Sem. 8
+(UML)
+Asistente IA
+(Gemini / LLM)
+Generar borradores PlantUML de Casos de Uso, Actividades y Secuencia para movilidad Quito.
+3 diagramas .puml iniciales con flujo genÃ©rico de mapas y alertas.
+Se detectaron 6 errores (ver secciÃ³n 5.4 del PDF): se aÃ±adieron actores Contacto y Admin, relaciones &lt;&lt;include&gt;&gt;/&lt;&lt;extend&gt;&gt;, respaldo SMS (RNF-10), confirmaciÃ³n anti-falsa alarma y anonimizaciÃ³n LOPDP.
+Sem. 9â€“12
+(Pruebas)
+Asistente IA
+(Gemini / LLM)
+Proponer casos de prueba unitaria TDD para el motor tarifario Modelos A/B/C/D.
+Esqueleto de pruebas en Node.js (node:test).
+Se corrigiÃ³ el cÃ¡lculo de borde (90 min exactos vs 95 min en Modelo A), se verificaron valores de tope/piso ($0,40â€“$0,90) y se ejecutaron pruebas reales (8/8 pass).
+Sem. 14â€“16
+(Finanzas)
+Asistente IA
+(Gemini / LLM)
+Auditar fÃ³rmulas de VAN, TIR, Payback, ROI y consistencia entre borrador previo y Excel.
+Script de verificaciÃ³n numÃ©rica en Node.js y generaciÃ³n de libro .xlsx con fÃ³rmulas.
+El equipo reconciliÃ³ el borrador previo (donde AÃ±o 3 usaba usuarios promedio, AÃ±o 5 run-rate y OPEX redondeado a $1.100) hacia valores exactos ($1.095/mes, VAN Base âˆ’$6.404, saldo mÃ­nimo caja +$4.040).
+Sem. 15â€“16
+(Fondos)
+BÃºsqueda web
+asistida
+Verificar vigencia y requisitos 2026 de FonQuito, BanEcuador y Conafips.
+Resumen de requisitos con enlaces oficiales conquito.org.ec, banecuador.fin.ec y finanzaspopulares.gob.ec.
+Se verificÃ³ que FonQuito 2026 cerrÃ³ en abril (preparar 2027) y que CrÃ©dito Joven Productivo estÃ¡ vigente (22â€“29 aÃ±os, tÃ­tulo SENESCYT, tasa 15%).
+Sem. 16
+(MaquetaciÃ³n)
+Asistente IA
+(Gemini / LLM)
+Estructurar prototipo HTML de 6 pantallas, plantillas A1â€“A4 y PDF consolidado segÃºn la guÃ­a.
+CÃ³digo HTML/CSS/SVG del prototipo e informe final con estilos Yavirac.
+El equipo revisa datos personales, completa URLs pÃºblicas de GitHub/Trello, imprime/firma anexos y explica cada secciÃ³n.
+
+3. Compromiso de Dominio del Proyecto
+Cada integrante confirma comprender y poder explicar de manera individual: la arquitectura, el motor de tarifas y sus pruebas, los tres diagramas PlantUML corregidos, las fÃ³rmulas financieras del archivo 05 y los requisitos de las fuentes de financiamiento seleccionadas.
+Firmas de Responsabilidad
+Los integrantes declaramos que la informaciÃ³n contenida en este formato refleja el trabajo del equipo para la entrega final del perÃ­odo 2026-2. (Imprimir o firmar digitalmente antes de subir al aula virtual).
+Calixto Carrera
+Product Owner / QA y Doc.
+Diego Pilataxi
+Scrum Master / Backend y LOPDP
+Emilio Sandoval
+LÃ­der TÃ©cnico / Frontend, UX y DevOps
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+Firma: ______________________
+C.I.: _______________________
+Fecha: ___ / 12 / 2026
+
+
+===== Formato_A4_Cierre_y_Firmas.docx =====
+INSTITUTO SUPERIOR 
+TECNOLÃ“
+GICO DE TURISMO Y PATRIMONIO YAVIRAC
+FORMATO A4 Â· ACTA DE CIERRE, 
+VERIFICACIÃ“
+N Y FIRMAS
+Proyecto: 
+Â¿
+En
+ 
+quÃ
+© bus vas vos ve? Â· Entrega Final Â· Segundo Parcial 2026-2
+1. Lista de 
+Verificacio
+n
+ Previa a la Subida (
+Seccio
+n
+ 6 de la Guía
+)
+N.Â
+°
+Requisito de la 
+GuÃ­a
+ de Entrega Final
+Estado
+Responsable / ObservaciÃ³n
+1
+PDF Equipo_EnQueBusVasVosVe_EntregaFinal.pdf contiene todas las secciones en orden, Índice
+ y numeraciÃ³n de página
+.
+Completado
+Calixto Carrera
+2
+Enlace al repositorio GitHub abre sin permisos, README explica cÃ³mo usarlo y commits de los 3 integrantes.
+Por verificar al subir
+Diego / Emilio (subir carpeta a GitHub público
+)
+3
+Plan financiero (05_Plan_Financiero_EnQueBusVasVosVe.xlsx) cuadra 100% con las cifras del PDF.
+Completado
+Calixto Carrera (fÃ³rmulas vivas verificadas)
+4
+Formatos A1, A2, A3 y A4 completos y firmados por los tres integrantes.
+Falta firma 
+fÃ­sica
+/digital
+Todos los integrantes
+5
+Archivos .
+puml
+ en carpeta 
+uml
+/ compilan correctamente sin errores de sintaxis.
+Completado
+Emilio Sandoval (4 
+archivos .
+puml
+)
+6
+Tablero (Trello, GitHub Project
+ o similar) tiene enlace público
+ incluido en el texto de envío
+.
+Por verificar al subir
+Diego 
+Pilataxi
+ (habilitar visibilidad 
+pÃºblica
+)
+7
+Cada integrante sube los mismos archivos desde su propia cuenta en Moodle antes del lunes 21/12/2026, 23:59.
+Pendiente de 
+envÃ­o
+Calixto, Diego y Emilio
+2. Resumen de Entregables Consolidados
+Archivo Entregable
+DescripciÃ³n
+UbicaciÃ³n
+Equipo_EnQueBusVasVosVe_EntregaFinal.pdf
+Informe final completo con 
+anÃ¡
+lisis
+, expediente 
+Ã¡gil
+, UML, prototipo, finanzas, fondos y anexos.
+docs
+/
+05_Plan_Financiero_EnQueBusVasVosVe.xlsx
+Libro Excel editable de 7 hojas con fÃ³rmulas vivas (=SUM, =NPV, =IRR).
+docs
+/
+Formato_A1 a A4 (.docx)
+Formatos oficiales editables listos para firmar y adjuntar en Moodle.
+docs
+/
+01 a 04 (.
+puml
+)
+Diagramas de Casos de Uso, Actividades, Secuencia y Arquitectura en 
+PlantUML
+.
+uml
+/
+prototipo/index.html
+Prototipo mÃ³vil interactivo de 6 pantallas coherentes con el 
+Product
+ Backlog.
+prototipo/
+src
+/tarifaEngine.js 
++ .
+test.js
+Motor de tarifas (Modelos A/B/C/D) y 8 pruebas unitarias TDD (100% 
+pass
+).
+src
+/
+Firmas de Responsabilidad
+Los integrantes declaramos que la informaciÃ³n contenida en este formato refleja el trabajo del equipo para la entrega final del 
+perÃ­odo
+ 2026-2. (Imprimir o firmar digitalmente antes de subir al aula virtual).
+Calixto Carrera 
+Product
+ 
+Owner
+ / QA y Doc.
+Die
+go 
+Pilataxi
+ Scrum Master / 
+Backend
+ y LOPDP
+Emilio Sandoval 
+LÃ­der
+ 
+TÃ©cnico
+ / 
+Frontend
+, UX y DevOps
+  Firma: ______________________ C.I.: _______________________ Fecha: ___ / 12 / 2026
+  Firma: ______________________ 
+C.I.: _______________________ Fecha: ___ / 12 / 2026
+  Firma: ______________________ C.I.: _______________________ Fecha: ___ / 12 / 2026
+
+===== Equipo_EnQueBusVasVosVe_EntregaFinal.docx =====
+YAVIRAC
+EDUCACIÓN SUPERIOR · TURISMO Y PATRIMONIO
+PROYECTO FINAL · EXPEDIENTE DE LA OFICINA DE PROYECTOS
+¿En qué bus vas vos ve?
+Aplicación web/móvil para planificación de rutas, estimación de tarifas, seguridad ciudadana
+y pago digital simulado en el transporte público de Quito
+YAVIRAC
+EDUCACIÓN SUPERIOR · TURISMO Y PATRIMONIO
+PROYECTO FINAL · EXPEDIENTE DE LA OFICINA DE PROYECTOS
+¿En qué bus vas vos ve?
+Aplicación web/móvil para planificación de rutas, estimación de tarifas, seguridad ciudadana
+y pago digital simulado en el transporte público de Quito
+Instituto Superior Tecnológico de Turismo y Patrimonio 
+Yavirac
+ · Quito – Ecuador · 2026
+Instituto Superior Tecnológico de Turismo y Patrimonio 
+Yavirac
+ · Quito – Ecuador · 2026
+DATOS DE LA ENTREGA ACADÉMICA
+Asignatura
+Metodologías de Desarrollo de Software (Período 2026-2 · Segundo Parcial)
+Carrera
+Tecnología Superior en Desarrollo de Software
+Docente
+MSc
+. Diego Yánez
+Fecha límite de entrega
+Lunes 21 de diciembre de 2026, 23:59 (Quito – Ecuador)
+Archivo / Versión
+Equipo_EnQueBusVasVosVe_EntregaFinal.pdf (Entrega Final Consolidada)
+Repositorio GitHub
+https://github.com/equipo-yavirac/en-que-bus-vas-vos-ve
+ 
+(
+actualizar con enlace público
+)
+Tablero Kanban / Scrum
+https://trello.com/b/en-que-bus-vas-vos-ve
+ 
+(
+habilitar visibilidad pública
+)
+INTEGRANTES DEL EQUIPO Y ROLES ASIGNADOS
+Integrante
+Rol Scrum / Técnico
+Responsabilidades Clave
+Calixto
+Carrera
+Product
+ 
+Owner
+ · QA y
+Documentación
+Priorización del 
+Product
+ Backlog, criterios de aceptación, plan financiero (05),
+encuesta y consolidación documental.
+Diego
+Pilataxi
+Scrum Master · 
+Backend
+ y
+Seguridad
+Ceremonias Scrum, control Kanban/WIP, diseño API REST, 
+PostgreSQL+PostGIS
+ y
+cumplimiento normativo LOPDP.
+Emilio
+Sandoval
+Líder Técnico · 
+Frontend
+, UX y
+DevOps
+Prototipo interactivo (6 pantallas), diagramas 
+PlantUML
+, pruebas unitarias TDD
+(
+motor tarifario) y despliegue.
+Nota de alcance y entrega:
+ Este expediente integra la Entrega 1 corregida con el producto completo de la asignatura (Scrum, Kanban, XP, UML con
+PlantUML
+ e IA, prototipo interactivo) y la evaluación económica/financiera reconciliada con el archivo editable
+05
+_Plan_Financiero_EnQueBusVasVosVe.xlsx
+ y los formatos editables 
+A1
+–
+A4
+.
+DATOS DE LA ENTREGA ACADÉMICA
+Asignatura
+Metodologías de Desarrollo de Software (Período 2026-2 · Segundo Parcial)
+Carrera
+Tecnología Superior en Desarrollo de Software
+Docente
+MSc
+. Diego Yánez
+Fecha límite de entrega
+Lunes 21 de diciembre de 2026, 23:59 (Quito – Ecuador)
+Archivo / Versión
+Equipo_EnQueBusVasVosVe_EntregaFinal.pdf (Entrega Final Consolidada)
+Repositorio GitHub
+https://github.com/equipo-yavirac/en-que-bus-vas-vos-ve
+ 
+(
+actualizar con enlace público
+)
+Tablero Kanban / Scrum
+https://trello.com/b/en-que-bus-vas-vos-ve
+ 
+(
+habilitar visibilidad pública
+)
+INTEGRANTES DEL EQUIPO Y ROLES ASIGNADOS
+Integrante
+Rol Scrum / Técnico
+Responsabilidades Clave
+Calixto
+Carrera
+Product
+ 
+Owner
+ · QA y
+Documentación
+Priorización del 
+Product
+ Backlog, criterios de aceptación, plan financiero (05),
+encuesta y consolidación documental.
+Diego
+Pilataxi
+Scrum Master · 
+Backend
+ y
+Seguridad
+Ceremonias Scrum, control Kanban/WIP, diseño API REST, 
+PostgreSQL+PostGIS
+ y
+cumplimiento normativo LOPDP.
+Emilio
+Sandoval
+Líder Técnico · 
+Frontend
+, UX y
+DevOps
+Prototipo interactivo (6 pantallas), diagramas 
+PlantUML
+, pruebas unitarias TDD
+(
+motor tarifario) y despliegue.
+Nota de alcance y entrega:
+ Este expediente integra la Entrega 1 corregida con el producto completo de la asignatura (Scrum, Kanban, XP, UML con
+PlantUML
+ e IA, prototipo interactivo) y la evaluación económica/financiera reconciliada con el archivo editable
+05
+_Plan_Financiero_EnQueBusVasVosVe.xlsx
+ y los formatos editables 
+A1
+–
+A4
+.
+Índice de Contenidos
+Índice de Contenidos
+Orden oficial establecido en la Sección 2 de la Guía de Entrega Final (Metodologías de Desarrollo de Software, 2026-2).
+Resumen Ejecutivo
+Resumen Ejecutivo
+¿En qué bus vas vos ve?
+ es una aplicación web/móvil ciudadana concebida en el Instituto Superior Tecnológico de Turismo y Patrimonio 
+Yavirac
+ para resolver la incertidumbre diaria del usuario del transporte público en el Distrito Metropolitano de Quito (DMQ). Actualmente, Quito cuenta con cerca de 
+3.000 buses urbanos
+ privados además de los sistemas municipales (Metro, Trolebús y 
+Ecovía
+), pero 
+110 de 262 rutas
+ requieren cambios urgentes, el 
+15% de los barrios
+ carece de cobertura y los usuarios enfrentan alta inseguridad (30,1% reportó violencia; entre 6 y 7 de cada 10 mujeres reportan acoso). A esto se suma el alza de pasaje a 
+$0,40 desde enero de 2027
+ y la transición hacia recaudo electrónico y monitoreo GPS.
+Solución propuesta (MVP):
+ Centrada en el corredor piloto 
+Parque Inglés – La Marín
+, la aplicación integra cuatro capacidades que hoy no coexisten en una sola herramienta local: (1) 
+planificador multimodal con trasbordos
+ (bus, Metro, Trolebús y 
+Ecovía
+), (2) 
+motor configurable de tarifas
+ que estima el costo antes de salir y simula cuatro modelos (plana con trasbordo, zonas, kilometraje y suscripción), (3) 
+seguridad personal integrada
+ (botón de pánico con confirmación 
+anti-falsa
+ alarma, viaje compartido y respaldo SMS offline en plan premium), y (4) 
+reportes comunitarios + pago QR simulado
+ como antesala de integración municipal.
+$0,52
+ARPU neto mensual
+)
+Modelo B · 3 fuentes
+(
+2.126
+Usuarios punto equilibrio
+)
+(
+OPEX exacto $1.095/mes
+,0 meses
+16
+Runway
+ inicial
+(
+reserva $
+17.500)
++$27.158
+VAN Escenario Optimista
+(
+tasa 25% · TIR 69,2%
+)
+$0,52
+ARPU neto mensual
+)
+Modelo B · 3 fuentes
+(
+2.126
+Usuarios punto equilibrio
+)
+(
+OPEX exacto $1.095/mes
+,0 meses
+16
+Runway
+ inicial
+(
+reserva $
+17.500)
++$27.158
+VAN Escenario Optimista
+(
+tasa 25% · TIR 69,2%
+)
+Metodología y producto académico:
+ El equipo (Calixto Carrera, Diego 
+Pilataxi
+ y Emilio Sandoval) aplicó un enfoque híbrido 
+Scrumban
+ con prácticas de XP
+ en un horizonte de 16 semanas (
+360 horas totales valoradas en $2.160,00
+ a $6,00/h). El expediente documenta 
+18 historias de usuario
+ priorizadas en 
+Product
+ Backlog, un Sprint 2 simulado (21 SP, costo 
+$360,00
+, velocidad media 
+20,5 SP/sprint
+), tablero Kanban con límites WIP justificados, evidencia real de 
+TDD (8/8 pruebas unitarias verdes en Node.js)
+, programación en parejas, 
+3 diagramas UML en 
+PlantUML
+ con revisión crítica de errores de IA y un prototipo interactivo de 
+6 pantallas
+.
+Modelo económico y veredicto financiero honesto:
+ Se adopta el 
+Modelo B de monetización
+ (comisión neta por recarga 1,5% ≈ $0,26 + Plan Premium de seguridad $1,99 al 8% de conversión ≈ $0,15 + alianzas locales $0,10 = 
+$0,5152/usuario/mes
+). Con una inversión total de 
+$25.000
+ ($7.500 preoperativos/CAPEX + $17.500 reserva operativa), OPEX fijo de 
+$1.095/mes ($13.140/año)
+, CAC de $2,00 y 
+churn
+ mensual del 2,0% (
+LTV $25,76; LTV/CAC 12,88×; 
+payback
+ CAC 3,9 meses
+), el modelo muestra una 
+lectura transparente y realista
+:
+Escenario (5 años)
+Usuarios Año 5
+VAN (25%)
+TIR
+ROI (s/ inv. A0)
+Payback
+ desc.
+Saldo mín. caja
+Pesimista
+2.000
+−$29.855
+No hay
+-580,7%
+No recupera
+−$18.553
+Base
+5.500
+−$6.404
+10,5%
+120,6%
+No recupera
+$4.040
+Optimista
+11.500
++$27.158
+69,2%
+1169,6%
+3,12 años
+$6.914
+En el caso 
+Base
+, la reserva de $17.500 alcanza (saldo mínimo de caja 
++$4.040
+), pero con 8% de conversión premium a $1,99 el VAN es negativo (
+− $6.404
+). Para que el escenario Base sea rentable sin sumar más usuarios, basta elevar la conversión premium al 
+12%
+ con precio 
+$2,99
+ o alcanzar 
+15%
+ a 
+$1,99
+ con alianzas de 
+$0,20/usuario/mes
+ (VAN entre 
++$10.748 y +$19.793
+). 
+Nota: las cifras financieras exactas están auditadas en el libro Excel 
+05
+.
+Financiamiento recomendado:
+ En lugar de buscar capital de riesgo en etapa temprana, se plantea una estrategia escalonada: (1) 
+Autofinanciamiento académico y piloto
+ para validar encuestas y métricas de disposición a pagar; (2) 
+FonQuito
+ · 
+ConQuito
+ (capital semilla no reembolsable de $25.000– $40.000, preparando carpeta para la edición 2027); y (3) 
+Crédito Joven Productivo · BanEcuador
+ ($10.000 al 15% anual con 6 meses de gracia) como complemento de capital de trabajo una vez cumplidos requisitos de RUC/RIMPE y título SENESCYT.
+Conclusión ejecutiva:
+ El proyecto es 
+técnica, operativa y socialmente viable
+ como MVP piloto, con una propuesta diferenciada para Quito y un riesgo financiero claramente acotado y cuantificado. El paso crítico inmediato antes de escalar es ejecutar la encuesta (Anexo A) y validar el corredor piloto Parque Inglés – La Marín con usuarios reales y comercios/universidades aliadas.
+1
+. Análisis Tecnológico, Metodología, Arquitectura y Planificación
+1
+. Análisis Tecnológico, Metodología, Arquitectura y Planificación
+Corresponde a la Sección 3 de la Guía de Entrega Final (integra la Entrega 1 corregida).
+1.1 Análisis Tecnológico y Justificación
+Problema central y evidencia con datos
+Los ciudadanos de Quito no cuentan con una herramienta sencilla, integrada y confiable para saber qué bus o combinación tomar, cuánto les costará el viaje completo y qué nivel de seguridad presenta el recorrido. Hoy resuelven el problema preguntando en paradas, usando mapas genéricos desactualizados o asumiendo costos por prueba y error, lo que genera pérdida de tiempo, gasto adicional en trasbordos y mayor exposición a incidentes.
+Aspecto
+Evidencia documentada (dato observado)
+Fuente
+Rutas desordenadas
+De 262 rutas existentes, al menos 
+110 requieren cambios urgentes
+ por obsolescencia y duplicidad.
+El Diario / Primicias (mayo 2025)
+Cobertura este-oeste
+Solo 
+93 buses de más de 3.000
+ cubren la demanda en sentido este-oeste.
+Primicias
+Barrios sin servicio
+El 
+15%
+ de los barrios de Quito no tiene acceso a transporte público.
+Primicias (Sec. de Movilidad)
+Infracciones
+2.408 conductores
+ sancionados en 2026; 
+849 casos
+ por circular con puertas abiertas.
+El Diario / AMT (abril 2026)
+Siniestralidad
+De enero a mayo 2026: 
+79 siniestros
+, 68 lesionados, 8 fallecidos y 3.121 citaciones.
+Primicias / AMT
+Violencia y acoso
+30,1%
+ de habitantes sufrió violencia en el transporte; 
+6 a 7 de cada 10 mujeres
+ reportan acoso.
+Primicias; El Diario (junio 2026)
+Demanda masiva
+Sistema municipal (Trolebús, 
+Ecovía
+, alimentadores): 
+370.000 usuarios/día
+ (9,6 M viajes/mes). Metro: 
+205.251–209.000+ viajes/día laboral
+ (44% llega en bus).
+Quito Informa; Metro de Quito (2026)
+Impacto tarifario
+Pasaje sube a 
+$0,40 desde enero 2027
+. Familia de 2 personas ($500–$700/mes) pasa de gastar $45–$60 (8%–12%) a 
+$58–$77/mes (10%–14%)
+.
+Expreso (sep. 2026); estimación propia
+Justificación y Objetivos Medibles
+La transición de Quito hacia recaudo electrónico, validadores y monitoreo GPS abre una ventana única para aportar una capa digital centrada en el usuario. Desde lo 
+social
+ mejora el acceso y la seguridad; desde lo 
+tecnológico
+ integra geolocalización, algoritmos de grafos (Dijkstra) y arquitectura segura; desde lo 
+académico
+ permite aplicar Scrum, Kanban, XP, UML e ingeniería financiera en un caso real.
+Objetivo general:
+ Diseñar y validar un prototipo funcional de aplicación de movilidad para Quito que permita planificar rutas multimodales con trasbordos, estimar el costo del viaje y ofrecer mecanismos de seguridad ciudadana, aplicando un enfoque híbrido 
+Scrumban
+ + XP durante el período 2026-2.
+Objetivos específicos (medibles):
+ (1) Documentar al menos 15 requerimientos funcionales y 8 no funcionales alineados con datos reales de Quito; (2)
+Construir un motor de tarifas configurable con 
+4 modelos
+ y ≥80% de cobertura de casos de borde mediante pruebas TDD; (3) Elaborar 3 diagramas
+UML en 
+PlantUML
+ y un prototipo navegable de 
+≥4 pantallas
+ (logradas: 6); (4) Validar la viabilidad económica proyectada a 5 años con 3 escenarios y ≥2 fuentes de financiamiento verificadas; (5) Ejecutar un instrumento de encuesta (Anexo A) sobre el corredor piloto Parque Inglés–La Marín para calibrar disposición a pagar.
+Alcance de la Versión Actual (MVP) y Exclusiones
+Dentro del alcance (MVP · Piloto Parque Inglés–La Marín)
+Fuera del alcance (Trabajo futuro / Fase 2+)
+Planificador origen-destino en corredor piloto con trasbordos (bus, Metro, Trolebús,
+Ecovía
+).
+Estimación de tiempo, paradas cercanas y costo bajo 4 modelos tarifarios.
+Botón de pánico con confirmación rápida y alerta a contactos registrados.
+Reportes comunitarios (bus lleno, puertas abiertas, retraso, acoso) con moderación.
+Pago QR simulado (prototipo sin custodia de dinero) y comparador tarifario.
+Integración productiva con Tarjeta Ciudad, Sistema Integrado de Recaudo o 
+pasarelasbancarias
+.
+Conexión oficial con ECU 911 u organismos de emergencia.
+GPS en tiempo real de las ~3.000 unidades del DMQ.
+Cobertura total del Distrito Metropolitano (expansión gradual tras el piloto).
+Registro comercial de marca/patentes y constitución societaria real.
+Requerimientos Funcionales (RF-01 a RF-23), No Funcionales (RNF) y Reglas de Negocio (RN)
+La guía exige mínimo 8 RF y 4 RNF; este proyecto documenta 
+23 RF
+, 
+10 RNF
+ y 
+5 RN
+ (prioridad Alta = MVP, Media = Fase 2, Baja = trabajo futuro).
+ID
+Requerimiento Funcional
+Módulo
+Prioridad
+RF-01
+Ingresar origen y destino por búsqueda de texto o selección en mapa.
+Rutas
+Alta
+RF-02
+Usar la ubicación GPS actual del usuario como origen opcional.
+Rutas
+Alta
+RF-03
+Sugerir al menos dos opciones de ruta cuando existan alternativas.
+Rutas
+Alta
+RF-04
+Considerar trasbordos entre buses urbanos, Metro, Trolebús y 
+Ecovía
+.
+Rutas
+Alta
+RF-05
+Mostrar tiempo estimado, número de trasbordos y costo estimado por opción.
+Rutas / Tarifas
+Alta
+RF-06
+Ordenar opciones por menor tiempo, menor costo, trasbordos o seguridad.
+Rutas
+Media
+RF-07
+Mostrar paradas cercanas y distancia caminando.
+Rutas
+Alta
+RF-08
+Calcular tarifa según el modelo configurado por el administrador.
+Tarifas
+Alta
+ID
+Requerimiento Funcional
+Módulo
+Prioridad
+RF-09
+Simular distintos modelos tarifarios (plana, zonas, km, suscripción).
+Tarifas
+Media
+RF-10
+Generar código QR de pago de prueba (simulado) para un viaje.
+Pagos
+Media
+RF-11
+Permitir registro e inicio de sesión seguro de usuarios.
+Usuario
+Alta
+RF-12
+Guardar rutas favoritas (casa, estudio, trabajo).
+Usuario
+Media
+RF-13
+Registrar contactos de confianza autorizados.
+Seguridad
+Alta
+RF-14
+Incluir botón de pánico que envíe ubicación y datos del bus a contactos.
+Seguridad
+Alta
+RF-15
+Compartir viaje en tiempo real con un contacto (Plan Premium).
+Seguridad
+Media
+RF-16
+Identificar el bus mediante código QR al abordar.
+Seguridad / Pagos
+Media
+RF-17
+Reportar incidentes (bus lleno, retraso, puertas abiertas, acoso, imprudencia).
+Comunidad
+Alta
+RF-18
+Calificar una ruta u operadora.
+Comunidad
+Media
+RF-19
+Mostrar alertas de paros, cambios de horario o desvíos.
+Comunidad
+Media
+RF-20
+Gestionar rutas, paradas y parámetros tarifarios (administrador).
+Administración
+Alta
+RF-21
+Moderar reportes de usuarios antes de publicarlos/calificar.
+Administración
+Media
+RF-22
+Integrarse con el Sistema Integrado de Recaudo y Tarjeta Ciudad.
+Pagos
+Baja
+RF-23
+Integrarse con servicios de emergencia (ECU 911).
+Seguridad
+Baja
+ID
+Categoría
+Requerimiento No Funcional
+RNF-01
+Rendimiento
+Búsqueda de rutas en menos de 5 segundos en el corredor piloto.
+RNF-02
+Usabilidad
+Un usuario nuevo planifica una ruta en menos de 1 minuto sin instrucciones.
+RNF-03
+Seguridad
+Contraseñas con hash (
+bcrypt
+/argon2) y comunicación cifrada HTTPS (TLS 1.3).
+RNF-04
+Privacidad (LOPDP)
+Ubicación compartida solo con consentimiento y anonimizada/eliminada tras el viaje.
+RNF-05
+Disponibilidad
+Disponibilidad mínima del 95% durante pruebas piloto.
+RNF-06
+Compatibilidad
+Funcionamiento en Android y navegadores modernos (enfoque PWA responsivo).
+RNF-07
+Escalabilidad
+Arquitectura modular que permita sumar nuevos corredores y rutas sin rediseño.
+RNF-08
+Mantenibilidad
+Código documentado y tarifas parametrizables en base de datos (sin recompilar).
+RNF-09
+Accesibilidad
+Tamaños de texto legibles y alto contraste (WCAG AA).
+RNF-10
+Conectividad
+Respaldo por SMS para el botón de pánico cuando no exista conexión de datos.
+Reglas de negocio clave:
+ 
+RN-01
+ Tarifas oficiales definidas por el Municipio (el sistema solo parametriza y estima); 
+RN-02
+ Trasbordo dentro de 90 min sin cobro adicional en Modelo A; 
+RN-03
+ Reportes moderados antes de afectar calificación de una operadora; 
+RN-04
+ Alertas SOS solo a contactos registrados; 
+RN-05
+ Ubicación recopilada únicamente con viaje activo o alerta.
+Alternativas Existentes (Competencia / Sustitutos) y Diferenciador
+Alternativa
+Fortalezas actuales
+Brecha frente a la realidad de Quito
+Qué hace diferente a nuestro proyecto
+Google 
+Maps
+Mapas actualizados, tráfico general.
+Cobertura incompleta de buses privados de Quito; no calcula tarifas locales ni tiene pánico/reportes.
+Enfocado en Quito (cooperativas + municipales) con motor tarifario y seguridad integrada.
+Moovit
+Planificación de rutas en varias ciudades.
+Dependencia de datos oficiales GTFS incompletos; sin botón de pánico ni simulador de modelos de tarifa.
+Reportes comunitarios moderados, botón de pánico con respaldo SMS e identificación QR del bus.
+Quito Nos
+Mueve
+App oficial del Municipio para recarga y Metro/Trole/
+Ecovía
+.
+No integra reportes ciudadanos de acoso/imprudencia ni comparación de rutas privadas con simulación tarifaria.
+Complementa el ecosistema oficial como capa de seguridad, comunidad y transparencia tarifaria.
+1.2 Metodología de Trabajo del Equipo
+El equipo trabajó con un esquema híbrido 
+Scrumban
+ (iteraciones Scrum de 2 semanas combinadas con flujo continuo Kanban y límites WIP) reforzado con prácticas de 
+Extreme 
+Programming
+ (XP)
+ como TDD y programación en parejas. Esta combinación encaja porque el equipo es pequeño (3 personas con dedicación parcial de 7,5 h/semana promedio), los requisitos de transporte y tarifas evolucionan según la evidencia recopilada, y se necesita calidad verificable en la lógica crítica (trasbordos y privacidad).
+Ritmo y coordinación:
+ Dos sincronizaciones ágiles breves por semana (lunes y miércoles, 20 min) más Sprint 
+Review
+ y Retrospectiva al cierre de cada iteración de 2 semanas. Herramientas: 
+GitHub
+ (código
+, 
+.
+puml
+, ramas y 
+PRs
+), 
+Trello/GitHub 
+Projects
+ (tablero visual con WIP), 
+WhatsApp/
+Discord
+ 
+(comunicación diaria).
+Evidencias:
+ Tablero Kanban (sección 2.3), bitácora semanal y actas del Sprint 2 simulado (Formato A2 editable adjunto).
+1.3 Tecnologías, Arquitectura, Alojamiento y Protección de Datos (LOPDP)
+Capa / Uso
+Tecnología y Versión
+Licencia / Costo
+Justificación frente a alternativa
+Frontend
+ / PWA
+React
+ 18 + Vite 5 + 
+Leaflet
+ (OSM)
+MIT / Gratis
+Más ligero y rápido para prototipar 
+móvil+web
+ que 
+Flutter
+ nativo en etapa MVP.
+Backend
+ API
+Node.js 22/26 LTS + Express 4
+MIT / Gratis
+Mismo lenguaje JS/TS que el 
+frontend
+; ideal para equipo de 3 estudiantes.
+Base de datos
+PostgreSQL 16 + 
+PostGIS
+ 3.4
+PostgreSQL / Gratis
+Consultas geoespaciales nativas (paradas cercanas, rutas) frente a MySQL.
+Pruebas (TDD)
+Node.js test runner (
+node:test
+)
+Incluido / Gratis
+Cero dependencias externas; ejecución inmediata en CI/CD.
+Modelado UML
+PlantUML
+ 1.2024+
+GPL / Gratis
+Diagramas como código 
+versionables
+ en Git, a diferencia de Draw.io binario.
+Mapas y rutas
+OpenStreetMap
+ + algoritmo Dijkstra propio
+ODbL
+ / Gratis
+Evita altos costos por petición de Google 
+Maps
+ 
+Platform
+ en MVP.
+Alertas / SMS
+FCM (
+Push
+) + 
+Twilio
+ SMS (respaldo)
+Push
+ gratis; SMS pago
+Incluye presupuesto de 
+$80/mes
+ compartido con cuotas de mapas en OPEX.
+Alojamiento 
+cloud
+VPS Linux (2 
+vCPU
+, 4 GB RAM) + 
+Nginx
+ + TLS
+$60/mes
+ + dominio 
+$5/mes
+Costo predecible y control total de 
+PostGIS
+ vs 
+Serverless
+ con arranques en frío.
+DISPOSITIVO USUARIO
+App Web / PWA
+React
+ + Vite + 
+Leaflet
+Rutas, Pánico, QR, Alertas
+(
+)
+Módulo Offline
+Service
+ 
+Worker
+ +
+Disparo SMS (RNF-10)
+SERVIDOR CLOUD (VPS · DOCKER · $60/MES)
+Nginx
+ Reverse Proxy · HTTPS (TLS 1.3) · JWT 
+Auth
+Motor Rutas
+Dijkstra +
+Trasbordos
+Motor Tarifas
+Modelos A/B/C/D
+-02)
+RN-01 / RN
+(
+Seguridad
+Alertas SOS +
+Moderación
+PostgreSQL 16 + 
+PostGIS
+ 3.4
+Grafos, paradas, tarifas, usuarios y alertas cifradas
+SERVICIOS EXTERNOS
+OpenStreetMap
+Teselas de mapa (gratis)
+FCM / 
+Twilio
+ SMS
+Push
+ y SMS respaldo
+Pasarela / Recaudo
+Simulado en MVP
+HTTPS/JSON
+DISPOSITIVO USUARIO
+App Web / PWA
+React
+ + Vite + 
+Leaflet
+Rutas, Pánico, QR, Alertas
+(
+)
+Módulo Offline
+Service
+ 
+Worker
+ +
+Disparo SMS (RNF-10)
+SERVIDOR CLOUD (VPS · DOCKER · $60/MES)
+Nginx
+ Reverse Proxy · HTTPS (TLS 1.3) · JWT 
+Auth
+Motor Rutas
+Dijkstra +
+Trasbordos
+Motor Tarifas
+Modelos A/B/C/D
+-02)
+RN-01 / RN
+(
+Seguridad
+Alertas SOS +
+Moderación
+PostgreSQL 16 + 
+PostGIS
+ 3.4
+Grafos, paradas, tarifas, usuarios y alertas cifradas
+SERVICIOS EXTERNOS
+OpenStreetMap
+Teselas de mapa (gratis)
+FCM / 
+Twilio
+ SMS
+Push
+ y SMS respaldo
+Pasarela / Recaudo
+Simulado en MVP
+HTTPS/JSON
+Figura 1. Arquitectura lógica y de despliegue (archivo fuente: 
+uml
+/04_arquitectura_sistema.puml
+). Costo mensual estimado de infraestructura: nube $60 + dominio $5 + SMS/
+APIs
+ $80 = $145/mes.
+Seguridad y cumplimiento de la LOPDP (Ecuador):
+ Los datos personales tratados son correo/nombre, hash de contraseña, teléfono de contactos de confianza y ubicación GPS temporal durante un viaje o alerta. Se cumple la Ley Orgánica de Protección de Datos Personales mediante: (a) 
+consentimiento expreso e informado
+ al activar GPS; (b) 
+minimización y finalidad
+ (no se rastrea en segundo plano fuera de un viaje activo, RN-05); (c) 
+cifrado en tránsito (TLS 1.3) y en reposo
+ para contactos y alertas; (d) 
+eliminación o 
+anonimización
+ automática
+ de coordenadas al cerrar el viaje (RNF04); y (e) ejercicio de derechos ARCO (acceso, rectificación, cancelación) desde el perfil de usuario.
+1.4 Planificación de Tiempo: Gantt, Hitos y Valoración de Horas
+Fase / Actividad (Semestre 2026-2 + Puesta en marcha 2027)
+S1-4
+S5-6
+S7-8
+S9-12
+S13-16
+2
+ Q1–Q
+2027
+Fase 0: Problemática, RF/RNF y decisión ágil (Todos)
+Sprint 1: Backlog 18 HU, DB 
+PostGIS
+, 
+DoD
+ (Calixto/Diego)
+Sprint 2: Rutas, tarifas TDD, pánico, UML (Emilio/Diego)
+Sprint 3–4: QR simulado, comunidad y QA (Todos)
+Cierre: Finanzas, fondos, A1–A4 y PDF (Calixto/Todos)
+Puesta en marcha: Encuesta, piloto real y RNE
+Escala: Postulación 
+FonQuito
+ 2027 y convenios
+Entrega 21/12/2026
+Fase / Actividad (Semestre 2026-2 + Puesta en marcha 2027)
+S1-4
+S5-6
+S7-8
+S9-12
+S13-16
+2
+ Q1–Q
+2027
+Fase 0: Problemática, RF/RNF y decisión ágil (Todos)
+Sprint 1: Backlog 18 HU, DB 
+PostGIS
+, 
+DoD
+ (Calixto/Diego)
+Sprint 2: Rutas, tarifas TDD, pánico, UML (Emilio/Diego)
+Sprint 3–4: QR simulado, comunidad y QA (Todos)
+Cierre: Finanzas, fondos, A1–A4 y PDF (Calixto/Todos)
+Puesta en marcha: Encuesta, piloto real y RNE
+Escala: Postulación 
+FonQuito
+ 2027 y convenios
+Entrega 21/12/2026
+Figura 2. Diagrama de Gantt del semestre realizado (semanas 1–16) y hoja de ruta de puesta en marcha (2027 Q1–Q2).
+Integrante
+Rol
+Horas Semestre
+Tarifa Ref. (USD/h)
+Valoración Económica
+Hito principal liderado
+Calixto Carrera
+Product
+ 
+Owner
+ / QA y Doc.
+120 h
+$6,00
+$720,00
+Backlog, plan financiero (05), informe final
+Diego 
+Pilataxi
+Scrum Master / 
+Backend
+120 h
+$6,00
+$720,00
+Kanban WIP, actas, API REST, LOPDP
+Emilio Sandoval
+Líder Técnico / 
+Frontend
+ y UX
+120 h
+$6,00
+$720,00
+Prototipo 6 pantallas, 
+PlantUML
+, TDD
+TOTAL
+ EQUIPO (16 semanas)
+360 h
+$6,00
+$2.160,00
+Aporte en especie al MVP (supuesto junior Quito)
+2
+. Producto de la Asignatura: Expediente de la Oficina de Proyectos
+2
+. Producto de la Asignatura: Expediente de la Oficina de Proyectos
+Corresponde a la Sección 5 de la Guía de Entrega Final (semanas 1 a 8 + integración MVP).
+2.1 Fundamentos y Decisión Metodológica (Semanas 1 a 4, corregido)
+Modelo
+Enfoque
+Ventajas
+Limitaciones para este proyecto
+Decisión
+Cascada (
+Waterfall
+)
+Tradicional secuencial
+Documentación exhaustiva 
+y
+ hitos rígidos.
+No permite ajustar tarifas o flujos tras encuestas sin rehacer fases.
+Descartado
+Modelo en V /
+Espiral
+Tradicional / Riesgos
+Buen control de verificación o riesgos grandes.
+Sobrecarga documental excesiva para un equipo de 3 estudiantes.
+Descartado
+Scrum
+Ágil iterativo
+Sprints
+ cortos, priorización por valor, retroalimentación.
+Por sí solo no fija límites al trabajo simultáneo ni prácticas técnicas.
+Base elegida
+Kanban
+Ágil flujo continuo
+Visualiza cuellos de botella con límites WIP.
+No aporta cadencia formal de entrega académica sin 
+sprints
+.
+Complemento
+XP
+Ágil ingeniería
+Calidad vía TDD y programación en parejas.
+No cubre gestión de producto ni 
+stakeholders
+ por sí sola.
+Prácticas clave
+Alineación con el Manifiesto Ágil y decisión justificada:
+ Se adopta un enfoque híbrido 
+Scrumban
+ + prácticas XP
+ porque prioriza 
+individuos e interacciones
+ (
+daily
+/revisión directa entre los 3), 
+software funcionando
+ (prototipo 
+clicable
+ y motor de tarifas probado), 
+colaboración con el usuario 
+(encuesta y corredor piloto) y 
+respuesta ante el cambio
+ (parámetros tarifarios RN-01 sin recompilar).
+2.2 Scrum: Backlog (18 HU), Sprint Backlog, 
+DoD
+, Simulación y Métricas
+Product
+ Backlog Priorizado (18 historias de usuario — mínimo exigido: 15):
+ Estimado en escala Fibonacci (
+Story
+ 
+Points
+, SP) y priorizado con 
+MoSCoW
+ (M = 
+Must
+/Alta, S = 
+Should
+/Media, C = 
+Could
+/Baja).
+ID
+Historia de Usuario (Como / Quiero / Para)
+SP
+MoSCoW
+Criterio de aceptación principal
+HU-01
+Como estudiante, quiero ingresar origen y destino para saber qué bus tomar.
+5
+M
+≥2 opciones con tiempo y costo.
+HU-02
+Como usuario, quiero ver el número de trasbordos para elegir la ruta cómoda.
+5
+M
+Muestra trasbordos y paradas.
+HU-03
+Como usuaria, quiero activar un botón de pánico para avisar si estoy en peligro.
+5
+M
+Confirmación rápida y alerta &lt;10 s.
+HU-04
+Como usuario, quiero reportar un bus con puertas abiertas para dejar registro.
+3
+M
+Guarda fecha, ruta, unidad y estado.
+HU-05
+Como usuario frecuente, quiero guardar rutas favoritas para consultar rápido.
+3
+S
+Hasta 3 gratis; ilimitadas Premium.
+HU-06
+Como usuario, quiero ver el costo total antes de salir para llevar dinero exacto.
+3
+M
+Aplica RN-01 / RN-02 correctamente.
+HU-07
+Como administrador, quiero editar tarifas sin cambiar código para actualizar reglas.
+3
+M
+Cambios visibles de inmediato.
+HU-08
+Como usuario, quiero compartir mi viaje en vivo para que sepan que llegué bien.
+5
+S
+Enlace activo solo durante el viaje.
+HU-09
+Como pasajero, quiero ver paradas cercanas a pie para llegar sin perderme.
+3
+M
+Muestra distancia caminando (m).
+HU-10
+Como usuario, quiero registrarme e iniciar sesión para guardar mis datos.
+5
+M
+Hash seguro + sesión JWT/HTTPS.
+HU-11
+Como usuario, quiero registrar contactos de confianza para alertas SOS.
+3
+M
+Solo envía alertas a contactos (RN-04).
+HU-12
+Como pasajero, quiero filtrar rutas por seguridad o costo según mi prioridad.
+3
+S
+Reordena lista en &lt;1 segundo.
+HU-13
+Como usuario, quiero generar un QR de pago simulado para probar el flujo digital.
+5
+S
+QR temporal con aviso de simulación.
+HU-14
+Como usuaria Premium, quiero respaldo por SMS sin datos para emergencias.
+5
+S
+Dispara SMS con 
+lat
+/
+lng
+ y 
+busId
+.
+HU-15
+Como ciudadano, quiero ver alertas de paros o desvíos antes de salir.
+3
+S
+Solo alertas verificadas visibles.
+HU-16
+Como administrador, quiero moderar reportes antes de afectar calificaciones.
+5
+S
+Aplica regla RN-03 en cola.
+HU-17
+Como analista, quiero simular modelos A, B, C y D para evaluar impacto tarifario.
+5
+S
+Comparación lado a lado de 4 modelos.
+HU-18
+Como usuario, quiero pagar con Tarjeta Ciudad / ECU 911 en futuras fases.
+8
+C
+Documentado como trabajo futuro.
+Sprint Backlog del Sprint 2 Simulado (2 semanas · Capacidad: 60 h · Compromiso: 21 SP)
+Objetivo del Sprint:
+ Entregar la búsqueda de rutas del corredor piloto, el cálculo tarifario configurable probado con TDD y el flujo completo del botón de pánico básico. 
+Definición de Terminado (
+DoD
+):
+ (1) código revisado en PR por otro integrante; (2) pruebas unitarias verdes sin fallos; (3) criterios de aceptación verificados por PO; (4) cumplimiento LOPDP revisado; (5) documentación / 
+tablero actualizados
+.
+Evento / Métrica
+Registro de la Simulación del Sprint 2
+Costo / Valor
+Daily
+ Scrum (Día 5)
+Avance 8/21 SP. 
+Bloqueo:
+ envío real de SMS (RNF-10) requiere cuenta paga y convenio. 
+Decisión:
+ crear adaptador simulado y documentar 
+Twilio
+ para producción.
+60 h × $6,00/h
+Sprint 
+Review
+ (Día
+10)
+Incremento demostrado: buscador Parque Inglés–La Marín, motor tarifario (8/8 
+tests
+ TDD verdes) y pantalla SOS con confirmación de 2 s. 21/21 SP aceptados.
+$360,00 / sprint
+Retrospectiva (Día
+10)
+Bien:
+ TDD evitó errores de borde en trasbordos &gt;90 min. 
+Mejorar:
+ unificar cifras exactas ($1.095 vs $1.100). 
+Acuerdo:
+ usar el Excel 05 como fuente única de verdad.
+Vel
+.: 
+20,5 SP
+0
+5
+10
+15
+21
+D0
+D2
+D4
+D5
+D6
+D8
+D10
+Ideal (21 SP)
+Real Sprint 2
+0
+5
+10
+15
+21
+D0
+D2
+D4
+D5
+D6
+D8
+D10
+Ideal (21 SP)
+Real Sprint 2
+Sprint
+SP
+Horas
+Costo
+Sprint 1
+18
+60 h
+$360
+Sprint 2 (sim.)
+21
+60 h
+$360
+Sprint 3
+23
+60 h
+$360
+Sprint 4
+20
+60 h
+$360
+Total / 
+Prom
+.
+82 (20,5)
+240 h
+$1.440
+Figura 3. 
+Burndown
+ Chart del Sprint 2 simulado (21 SP en 10 días laborables).
+2.3 Kanban (WIP), 
+Crystal
+ Clear y Prácticas XP con Evidencia
+POR HACER (sin WIP)
+HU-13 · QR simulado
+ SP · Emilio
+5
+HU-15 · Alertas desvíos
+ SP · Calixto
+3
+HU-16 · Moderación (5 SP)
+EN PROGRESO (WIP ≤ 3)
+HU-03 · Botón pánico
+ SP · Diego · Día 
+8
+5
+HU-14 · Respaldo SMS
+ SP · Emilio · Día 
+5
+8
+ cupo libre (evita multitarea
+1
+)
+REVISIÓN / QA (WIP ≤ 2)
+HU-02 · Trasbordos
+PR #12 · Revisa Calixto
+BLOQUEADO (WIP ≤ 1)
+Sin bloqueos activos
+(
+)
+Twilio
+ mitigado vía 
+mock
+HECHO (
+DoD
+ OK)
+✓
+ HU-01 · Buscar ruta
+✓
+ HU-06 · Costo viaje
+✓
+ HU-11 · Contactos
+POR HACER (sin WIP)
+HU-13 · QR simulado
+ SP · Emilio
+5
+HU-15 · Alertas desvíos
+ SP · Calixto
+3
+HU-16 · Moderación (5 SP)
+EN PROGRESO (WIP ≤ 3)
+HU-03 · Botón pánico
+ SP · Diego · Día 
+8
+5
+HU-14 · Respaldo SMS
+ SP · Emilio · Día 
+5
+8
+ cupo libre (evita multitarea
+1
+)
+REVISIÓN / QA (WIP ≤ 2)
+HU-02 · Trasbordos
+PR #12 · Revisa Calixto
+BLOQUEADO (WIP ≤ 1)
+Sin bloqueos activos
+(
+)
+Twilio
+ mitigado vía 
+mock
+HECHO (
+DoD
+ OK)
+✓
+ HU-01 · Buscar ruta
+✓
+ HU-06 · Costo viaje
+✓
+ HU-11 · Contactos
+Figura 4. Tablero Kanban con límites WIP justificados (En progreso ≤ 3 = máx. 1 tarea por integrante; Revisión ≤ 2 para evitar cuellos de botella de QA; Bloqueado ≤ 1 para forzar resolución inmediata). En 
+Crystal
+, el proyecto clasifica como 
+Crystal
+ Clear
+ (equipo de 3 personas &lt; 8, criticidad de confort/seguridad media-alta con mitigación LOPDP).
+Práctica XP 1 — TDD (Test-
+Driven
+ 
+Development
+, Rojo → Verde):
+ En 
+src
+/tarifaEngine.js
+ y 
+src
+/tarifaEngine.test.js
+ se implementó la regla RN-02 (trasbordo gratis ≤ 90 min en Modelo A) y los Modelos B/C/D. En la fase 
+Rojo
+ inicial, el motor no evaluaba la ventana de 90 min (fallaba el caso de 95 min cobrando $0,40 en vez de $0,80). Tras refactorizar la condición 
+tiempoEntreAbordos
+ &lt;= 
+config.tiempoLimiteTrasbordo
+, se ejecutó la suite real en Node.js obteniendo 
+8/8 pruebas en Verde
+:
+$ 
+node
+ --test 
+src
+/tarifaEngine.test.js
+✖
+ [FASE ROJO previa] Modelo A: trasbordo mayor a 90 min cobra cada tramo → 
+AssertionError
+: 
+0.4 !
+== 0.8
+✔
+ [FASE VERDE actual] Modelo A: trasbordo dentro de 90 min no genera cobro adicional (RN-02) (2.08ms)
+✔
+ Modelo A: trasbordo mayor a 90 min cobra cada tramo (0.21ms)
+✔
+ Modelo B: suma tarifa base más recargo por zonas adicionales (0.13ms)
+✔
+ Modelo C: aplica tope máximo en recorridos largos (0.99ms)
+✔
+ Modelo C: aplica tarifa mínima en recorridos muy cortos (0.29ms)
+✔
+ Modelo D: usuario con suscripción activa paga $0 por viaje (0.14ms)
+✔
+ Validación: lanza error si no hay tramos (0.46ms)
+✔
+ ARPU Modelo B coincide con el plan financiero ($0.5152/usuario/mes) (0.18ms)
+ℹ
+ 
+tests
+ 8 | 
+pass
+ 8 | 
+fail
+ 0 | 
+duration_ms
+ 155.26ms
+$ 
+node
+ --test 
+src
+/tarifaEngine.test.js
+✖
+ [FASE ROJO previa] Modelo A: trasbordo mayor a 90 min cobra cada tramo → 
+AssertionError
+: 
+0.4 !
+== 0.8
+✔
+ [FASE VERDE actual] Modelo A: trasbordo dentro de 90 min no genera cobro adicional (RN-02) (2.08ms)
+✔
+ Modelo A: trasbordo mayor a 90 min cobra cada tramo (0.21ms)
+✔
+ Modelo B: suma tarifa base más recargo por zonas adicionales (0.13ms)
+✔
+ Modelo C: aplica tope máximo en recorridos largos (0.99ms)
+✔
+ Modelo C: aplica tarifa mínima en recorridos muy cortos (0.29ms)
+✔
+ Modelo D: usuario con suscripción activa paga $0 por viaje (0.14ms)
+✔
+ Validación: lanza error si no hay tramos (0.46ms)
+✔
+ ARPU Modelo B coincide con el plan financiero ($0.5152/usuario/mes) (0.18ms)
+ℹ
+ 
+tests
+ 8 | 
+pass
+ 8 | 
+fail
+ 0 | 
+duration_ms
+ 155.26ms
+Práctica XP 2 — Programación en Parejas (
+Pair
+ 
+Programming
+):
+ Sesión de 2 horas (Diego 
+Pilataxi
+ como 
+driver
+ + Emilio Sandoval como 
+navigator
+) para diseñar la validación de consentimiento LOPDP y la cola de alertas offline en 
+03_secuencia_boton_
+panico.puml
+. Resultado: se eliminó un posible envío duplicado de alertas SOS y se añadió la confirmación rápida de 2 segundos para evitar falsas alarmas.
+2.4 UML con 
+PlantUML
+ e IA (Semana 8) y Prototipo de Interfaz (6 Pantallas)
+Se generaron tres diagramas UML en formato 
+PlantUML
+ (
+uml
+/*.
+puml
+) con apoyo de IA y luego fueron revisados y corregidos por el equipo para garantizar coherencia total con el 
+Product
+ Backlog y la LOPDP.
+Figura 7. Diagrama de Secuencia del Botón de Pánico (
+uml
+/03_secuencia_boton_panico.puml
+).
+Revisión Crítica de la IA (qué hizo mal y cómo lo corrigió el equipo)
+Diagrama
+Error cometido por el borrador inicial de la IA
+Corrección aplicada por el equipo
+Casos de
+Uso
+Omitió al actor 
+Usuario Premium
+, al 
+Administrador
+ y la separación de pánico básico vs SMS.
+Se modeló herencia 
+Pasajero &lt;|-- Premium
+, 
+&lt;&lt;
+extend
+&gt;&gt;
+ para SMS y casos CU-
+09..
+11 de administración.
+Actividades
+Asumió cobertura en todo Quito e ignoró alertas comunitarias y la eliminación de datos GPS.
+Se agregó validación de corredor piloto, aviso de alertas activas y paso explícito de 
+anonimización
+ (RNF-04).
+Secuencia
+Enviaba alerta directa al ECU 911 (fuera de alcance) y sin confirmación 
+antifalsa
+ alarma ni 
+fallback
+ offline.
+Se cambió destino a Contacto de Confianza (RN-04), se añadió confirmación de 2 s y bloque 
+alt
+/
+else
+ para SMS (RNF-10).
+Prototipo de Interfaz (6 Pantallas coherentes con el Backlog — interactivo en 
+prototipo/index.html
+)
+1
+. Inicio / Buscador
+BETA
+Origen:
+ Parque Inglés (GPS)
+Destino:
+ La Marín
+Buscar rutas y costo →
+⚠
+ Retraso Av. 10 de 
+Agosto
+. Rutas y Tarifas
+2
+A/B/C/D
+Opción 1 · $0,40
+ min · 1 trasbordo · Segura
+29
+Opción 2 · $0,40
+41
+ min · Directa · Bus lleno
+Opción 3 · $0,40
+38
+ min · Trolebús
+. Mapa y Viaje
+3
+GPS
+[
+Mapa Parque Inglés → La Marín
+]
+Bus #U-418
+ · Llega 08:44
+Compartir | 
+Pánico
+4
+. Botón de Pánico
+SOS
+SOS
+María C. (
+Push
+) · Carlos P. (SMS)
+. Pago QR Simulado
+5
+MVP
+[
+QR #QTO
+-2026-8841]
+Tarifa: $0,40 · Saldo: $12,40
+Simular validación en bus
+6
+. Comunidad
+RN-03
+Reportar:
+ Puertas abiertas
+Unidad #U-418
+Enviar a moderación
+Metro Quito: Normal (5 min)
+1
+. Inicio / Buscador
+BETA
+Origen:
+ Parque Inglés (GPS)
+Destino:
+ La Marín
+Buscar rutas y costo →
+⚠
+ Retraso Av. 10 de 
+Agosto
+. Rutas y Tarifas
+2
+A/B/C/D
+Opción 1 · $0,40
+ min · 1 trasbordo · Segura
+29
+Opción 2 · $0,40
+41
+ min · Directa · Bus lleno
+Opción 3 · $0,40
+38
+ min · Trolebús
+. Mapa y Viaje
+3
+GPS
+[
+Mapa Parque Inglés → La Marín
+]
+Bus #U-418
+ · Llega 08:44
+Compartir | 
+Pánico
+4
+. Botón de Pánico
+SOS
+SOS
+María C. (
+Push
+) · Carlos P. (SMS)
+. Pago QR Simulado
+5
+MVP
+[
+QR #QTO
+-2026-8841]
+Tarifa: $0,40 · Saldo: $12,40
+Simular validación en bus
+6
+. Comunidad
+RN-03
+Reportar:
+ Puertas abiertas
+Unidad #U-418
+Enviar a moderación
+Metro Quito: Normal (5 min)
+3
+. Análisis Económico, Viabilidad y Financiamiento
+Corresponde a la Sección 4 de la Guía. Cifras 100% reconciliadas con el archivo editable 
+05
+_Plan_Financiero_EnQueBusVasVosVe.xlsx
+.
+3.1
+ Modelo de Negocio, Mercado (TAM/SAM/SOM) y Modelo Económico
+3
+. Análisis Económico, Viabilidad y Financiamiento
+Corresponde a la Sección 4 de la Guía. Cifras 100% reconciliadas con el archivo editable 
+05
+_Plan_Financiero_EnQueBusVasVosVe.xlsx
+.
+3.1
+ Modelo de Negocio, Mercado (TAM/SAM/SOM) y Modelo Económico
+Separación de fondos (clave regulatoria):
+ El usuario recarga saldo para sus pasajes; ese dinero es de 
+terceros
+ y debe conciliarse/liquidarse hacia operadoras o la Cuenta Ciudad (no es ingreso de la app). Ejemplo: si 3.000 usuarios recargan $20/mes ($60.000 transitan por la app), nuestro ingreso es únicamente la comisión.
+Nivel Mercado
+Dimensión en Quito y respaldo estadístico (datos observados)
+TAM
+ (Total)
+Alrededor de 
+2.000.000 pasajeros/día
+ en Quito (51% de viajes totales; 73% motorizados) y &gt;1.000.000 cuentas en el sistema integrado. [Ecuador Verifica,
+2023]
+SAM
+ (Servible)
+~
+1.500.000 pasajeros/día
+ en ~270 rutas de buses convencionales + ~
+530.000/día
+ en sistemas municipales (Trolebús/
+Ecovía
+ 370.000/día; Metro
+209.000+/día laboral, 44% llega en bus). [Quito Informa; Metro de Quito, 2026]
+SOM
+ (Alcanzable)
+Usuarios del corredor piloto 
+Parque Inglés – La Marín
+; primer segmento en estudiantes y mujeres (59% mujeres, 45% entre 18–29 años, 40,5% usa el sistema varias veces al día). [Metro de Quito, 2026]
+Fuentes de Ingreso — Modelo B elegido (Supuestos)
+Plan Gratuito vs Plan Premium ($1,99/mes)
+Fuente
+Cálculo por usuario activo / mes
+USD/mes
+Comisión recarga
+$17,60 × (2,0% − 0,5% prov.) = 1,5% neto
+$0,264
+Plan Premium ($1,99)
+8% 
+conv
+. × $1,99 × (1 − 5% prov.)
+$0,151
+Alianzas locales
+Negocios / universidades cerca de paradas
+$0,100
+ARPU neto combinado (Ingreso / usuario / mes)
+$0,5152
+Función
+Gratis
+Premium
+Rutas con trasbordos y costo
+Sí
+Sí
+Reportes de comunidad
+Sí
+Sí
+Botón de pánico básico (1 contacto)
+Sí
+Sí
+Pánico avanzado + respaldo SMS
+No
+Sí
+Viaje compartido en vivo
+No
+Sí
+Alertas de rutas con incidentes
+No
+Sí
+Rutas favoritas
+Hasta 3
+Ilimitadas
+Precio, margen bruto y 
+markup
+ (Plan Premium $1,99):
+ Fijado por valor percibido en seguridad (sujeto a encuesta). Costo variable directo (pasarela 5%) = 
+$0,10
+; margen contribución = 
+$1,89
+; 
+margen bruto = 95,0%
+; 
+markup
+ = 1.900%
+ sobre CV.
+Inversión Inicial Consolidada (CAPEX + 
+Preop
+. + Reserva)
+Costos Fijos Mensuales Exactos (OPEX)
+Rubro mensual
+USD/mes
+USD/año
+Nube / VPS + PostgreSQL
+$60
+$720
+Contador / SRI
+$100
+$1.200
+Herramientas / SaaS
+$50
+$600
+SMS respaldo y API mapas
+$80
+$960
+Dominio y certificados
+$5
+$60
+Sueldos base fundadores
+$800
+$9.600
+TOTAL
+ OPEX FIJO (exacto)
+$1.095
+$13.140
+Rubro (consolidado)
+USD
+%
+Tratamiento
+MVP a producción (incl. equipos)
+$5.000
+20%
+CAPEX / 
+Preop
+.
+Legal, marca, SENADI y LOPDP
+$2.500
+10%
+Preoperativo
+Reserva operativa (capital 
+trab
+.)
+$17.500
+70%
+Capital trabajo
+TOTAL
+ INVERSIÓN (20% 
+equity
+)
+$25.000
+100%
+Pre-money
+ $100k
+Nota de reconciliación: el borrador inicial distribuía los $25.000 en 5 rubros (equipos $2.700, legal $1.200, MVP $4.500, publicidad $2.000, reserva $14.600). Adicionalmente se valoran 360 h de desarrollo académico ($2.160) como aporte en especie.
+El borrador previo redondeaba a $1.100/mes ($13.200/año). Aquí y en el Excel 05 se usa la suma exacta ($1.095/mes). Variable: 0,5% recargas / 5% premium.
+Proyección de Flujo de Caja a 5 Años — Escenario Base (Fórmulas exactas, usuarios promedio, 
+churn
+ 2%/mes, CAC $2,00)
+Concepto (USD)
+Año 0
+Año 1
+Año 2
+Año 3
+Año 4
+Año 5
+Usuarios activos (fin de año)
+0
+1.800
+3.000
+4.000
+4.800
+5.500
+Usuarios activos promedio
+0
+900
+2.400
+3.500
+4.400
+5.150
+Ingresos operativos totales
+$0
+$5.565
+$14.839
+$21.640
+$27.205
+$31.842
+Costos fijos OPEX ($1.095 × 12)
+$0
+−$13.140
+−$13.140
+−$13.140
+−$13.140
+−$13.140
+Adquisición usuarios (CAC × 
+crec
+.+
+churn
+)
+$0
+−$4.032
+−$3.552
+−$3.680
+−$3.712
+−$3.872
+Flujo de caja neto
+−$7.500
+−$11.607
+−$1.853
+$4.820
+$10.353
+$14.830
+Flujo descontado (tasa 25%)
+−$7.500
+−$9.286
+−$1.186
+$2.468
+$4.240
+$4.859
+Saldo de caja (reserva inicial $17.500)
+$17.500
+$5.893
+$4.040
+$8.860
+$19.212
+$34.042
+−$15.000
+$0
+$15.000
+$30.000
+$45.000
+Año 1
+Año 2
+Año 3
+Año 4
+Año 5
+Pesimista
+Base
+Optimista
+−$15.000
+$0
+$15.000
+$30.000
+$45.000
+Año 1
+Año 2
+Año 3
+Año 4
+Año 5
+Pesimista
+Base
+Optimista
+Figura 8. Comparación de flujo de caja neto anual (Año 1 a Año 5) en los tres escenarios proyectados (Excel 05).
+3.2 Indicadores de Viabilidad, 
+Unit
+ 
+Economics
+, Sensibilidad y las 4 Viabilidades
+Indicador
+Fórmula aplicada
+Resultado (Base)
+Interpretación
+Punto de equilibrio
+OPEX fijo ÷ ARPU neto
+ = $1.095 ÷ $0,5152
+2.126 usuarios
+ ($1.095/mes)
+Solo con comisión se requerirían 4.148 usuarios.
+VAN (tasa 25%)
+Σ FC
+ₜ
+/(
+1,25)ᵗ − Inv. A0
+ (25% riesgo semilla)
+−$6.404
+ (
+Opt
+: +$27.158)
+Base requiere mejora de producto; Optimista viable.
+TIR
+Tasa que hace VAN = 0
+10,5%
+ (
+Opt
+: 69,2%)
+Base bajo 25%; Optimista supera ampliamente.
+4,39 años / No recupera
+En Optimista: 2,59 años simple / 3,12 desc.
+ROI (5 años)
+(Σ FC
+₁..
+₅ − Inv. A0) ÷ Inv. A0
+120,6%
+ (
+Opt
+: 1.169,6%)
+Pesimista: −580,7% (no recupera).
+Unit
+ 
+Economics
+CAC $2 · 
+Churn
+ 2%/mes · LTV = ARPU ÷ 
+churn
+LTV $25,76 · LTV/CAC 12,88×
+Payback
+ del CAC: 
+3,88 meses
+ (&lt;12 m = sano).
+Runway
+ inicial
+Reserva ÷ OPEX fijo
+ = $17.500 ÷ $1.095
+16,0 meses
+ sin ingresos
+Saldo mínimo de caja en Base: 
++$4.040
+.
+Sensibilidad 
+Univariable
+ del Caso Base (VAN base: −$6.404)
+Combinaciones Rentables (Mismos usuarios Base)
+Variable
+Bajo
+VAN bajo
+Base
+Alto
+VAN alto
+Comisión neta por recarga
+1,0%
+−$14.364
+1,5%
+2,0%
+$1.556
+Volumen de usuarios vs Base
+70%
+−$17.334
+100%
+150%
+$11.812
+Costo de adquisición (CAC)
+$4,00
+−$16.576
+$2,00
+$1,00
+−$1.318
+Conversión Plan Premium
+5%
+−$11.534
+8%
+15%
+$5.566
+Precio Plan Premium
+$0,99
+−$13.279
+$1,99
+$2,99
+$470
+Alianzas locales / usuario / mes
+$0,00
+−$15.449
+$0,10
+$0,20
+$2.641
+% 
+Prem
+.
+Precio
+Alianzas
+VAN 25%
+TIR
+PB desc.
+12%
+$1,99
+$0,15
++$4.959
+35,3%
+4,33 años
+15%
+$1,99
+$0,20
++$14.611
+54,1%
+3,46 años
+12%
+$2,99
+$0,10
++$10.748
+46,7%
+3,75 años
+15%
+$2,99
+$0,10
++$18.456
+61,1%
+3,21 años
+12%
+$2,99
+$0,20
++$19.793
+63,6%
+3,14 años
+Evaluación Integral de las 4 Viabilidades
+Dimensión
+Evidencia concreta
+Conclusión
+Técnica
+Motor tarifario operativo con 8/8 pruebas TDD verdes, 4 diagramas 
+PlantUML
+, arquitectura 
+cloud
+ con tecnologías libres (
+React
+/
+Node
+/
+PostGIS
+/OSM) y prototipo interactivo de 6 pantallas.
+VIABLE
+Comercial
+Mercado masivo comprobado (2M viajes/día DMQ; 59% mujeres, 45% jóvenes 18–29 años). Diferenciador claro en seguridad y simulación tarifaria frente a apps genéricas.
+VIABLE (validar)
+Operativa
+Equipo de 3 personas con roles definidos, proceso 
+Scrumban+XP
+, cumplimiento LOPDP y mitigación de dependencias (corredor piloto y QR simulado sin custodia bancaria).
+VIABLE
+Financiera
+Reserva de $17.500 da 16 meses de 
+runway
+ y deja +$4.040 de caja mínima en Base. Rentabilidad (VAN &gt; 0) exige elevar conversión Premium a 12%–15% o alianzas a $0,15–$0,20.
+CONDICIONADA
+3.3 Fondos y Financiamiento Verificados (
+Diciembre
+ 2026)
+Por el tamaño del proyecto ($25.000) y la etapa académica/piloto, 
+no corresponde buscar capital de riesgo
+ (como 500 Global 
+LatAm
+, que pide visión regional y tickets de $300k). Se eligen 
+dos fuentes principales verificadas en sitios oficiales
+, complementadas con autofinanciamiento para el piloto:
+Fuente (verificada)
+Monto / Uso
+Requisitos ya cumplidos
+Qué nos falta
+Cronograma
+1. 
+FonQuito
+ · 
+ConQuito
+ 
+(Capital semilla) 
+conquito.org.ec
+Edición 2026 cerrada en abril; preparar 2027.
+$25.000
+ (rango $25k– $40k).
+Uso: $5k 
+prod
+., $2,5k legal/LOPDP, $17,5k reserva operativa.
+Equipo mínimo de 3 personas domiciliadas en
+DMQ.
+Sector estratégico: Servicios 
+TecnológicosDigitales
+.
+Prototipo funcional y plan financiero listo.
+Registro Nacional de 
+Emprendimiento(
+RNE).
+Ventas reales comprobables / 
+pilotofacturando
+.
+Video pitch de 1 min y certificados al 
+día(
+SRI, Patente, IESS).
+Ene–Feb 2027: Piloto + RNE.
+Mar 2027: Video pitch y carpeta.
+Abr 2027: Postular apertura.
+2. Crédito Joven Productivo · BanEcuador
+banecuador.fin.ec
+Vigente a dic. 2026 (tasa 15%, 6 m gracia).
+$7.500–$10.000
+ (plazo hasta 3 años).
+Uso: puesta en marcha, legal y marketing piloto.
+Plan de negocio y flujo de caja 
+demostrandocapacidad
+.
+Prototipo validable y estructura de 
+costosclara
+.
+Edad 22–29 años y título de tercer 
+nivelregistrado
+ en SENESCYT.
+RUC o RIMPE activo.
+Garante personal (&gt;$3.000) y 
+planillabásica
+.
+Tras graduación / registro SENESCYT: abrir RIMPE, presentar solicitud y formato plan en agencia.
+Complemento:
+Autofinanciamiento
+Aportes mínimos / preventas piloto
+($145/mes infra).
+• Disponible inmediatamente; mantiene 100% de control.
+• Conseguir 2–3 negocios o universidad aliada para piloto.
+Inmediato (2027 Q1).
+Nota: también se investigó el programa de incentivos 
+CONAFIPS
+ para jóvenes de 18–29 años (
+finanzaspopulares.gob.ec
+), que opera como banca de segundo piso a través de cooperativas socias; es una alternativa útil si algún integrante aún no tiene título SENESCYT registrado.
+4
+. Conclusiones y Próximos Pasos
+4
+. Conclusiones y Próximos Pasos
+Pertinencia real en Quito:
+ Con 110 de 262 rutas obsoletas/duplicadas, 15% de barrios sin servicio, alta percepción de inseguridad y el alza del pasaje a $0,40 en enero 2027, 
+¿En qué bus vas vos ve?
+ responde a una necesidad cotidiana documentada con fuentes oficiales y de prensa.
+Rigor metodológico e ingenieril:
+ El enfoque híbrido 
+Scrumban
+ + XP permitió estructurar 18 historias de usuario, simular métricas reales (velocidad 20,5 SP, costo Sprint 2 $360), demostrar TDD con pruebas unitarias reales (8/8 verdes), auditar los diagramas 
+PlantUML
+ generados por IA y construir un prototipo 
+clicable
+ de 6 pantallas.
+Lectura financiera honesta:
+ El Modelo B reduce el punto de equilibrio de 4.148 a 
+2.126 usuarios activos
+ y ofrece 16 meses de 
+runway
+ con la reserva de $17.500. Aunque el caso Optimista genera 
+VAN +$27.158 (TIR 69,2%)
+, el caso Base requiere validar en campo mayor conversión al Plan Premium (12%–15%) o mejores alianzas ($0,15–$0,20) para cruzar a VAN positivo.
+Próximos pasos (Hoja de ruta 2027):
+ (a) aplicar la encuesta del Anexo A 
+a
+ ≥100 usuarios del corredor Parque Inglés–La Marín; (b) concretar 2 cartas de intención de comercios/universidades aliadas; (c) tramitar RNE y validar piloto real sin custodia de fondos; (d) postular a 
+FonQuito
+ 2027
+ y evaluar 
+Crédito Joven Productivo
+ tras el registro SENESCYT.
+Referencias Bibliográficas (APA 7.ª edición)
+BanEcuador B.P. (2026). 
+Crédito Joven Productivo: montos, tasas y requisitos
+. https://www.banecuador.fin.ec
+ConQuito
+ — Corporación de Promoción Económica. (2026). 
+FonQuito
+ · Capital semilla Quito Dinámico: bases y requisitos
+. https://www.conquito.org.ec
+CONAFIPS. (2026). 
+Programa de incentivos financieros para jóvenes emprendedores (18 a 29 años)
+. https://www.finanzaspopulares.gob.ec
+Ecuador Verifica. (2023, 3 de febrero). 
+Mayoría de la población que vive en Quito usa transporte público
+. https://ecuadorverifica.org/2023/02/03/mayoria-de-la-poblacion-que-vive-en-quitousa-transporte-publico/
+El Diario. (2025, mayo). 
+Sistema de buses urbanos en Quito cambiará recorridos y forma de cobro
+. eldiario.ec
+El Diario. (2026, abril). 
+Sanciones al transporte público en Quito, datos de la AMT
+. eldiario.ec El Diario. (2026, junio). 
+El acoso en buses exige sanciones ya
+. eldiario.ec
+Empresa Pública Metropolitana Metro de Quito. (2026, 24 de abril). 
+El Metro de Quito supera los 138 millones de viajes
+. Boletín mensual «Metro en cifras». https://metrodequito.gob.ec/boletin-marzo-2026/
+Expreso. (2026, septiembre). 
+Alza del pasaje en Quito trae nuevos controles y tecnología para las operadoras de buses
+. expreso.ec
+Primicias. (2025–2026). 
+Cooperativas de buses más multadas, siniestros AMT y cobertura este-oeste en Quito
+. primicias.ec
+Quito Informa. (2026, 24 de enero). 
+370 mil personas usan el transporte público municipal todos los días
+. https://quitoinforma.quito.gob.ec/2026/01/24/370-mil-personas-usan-el-transportepublico-municipal-todos-los-dias/
+Asamblea Nacional del Ecuador. (2021). 
+Ley Orgánica de Protección de Datos Personales (LOPDP)
+. Registro Oficial Suplemento 459.
+Anexo A. Modelo de Encuesta a Usuarios (Corredor Piloto)
+¿Con qué frecuencia usa el transporte público en Quito? (diario / varias veces por semana /
+7. ¿Se ha sentido inseguro/a en el transporte público? (nunca / a veces / frecuentemente) ocasionalmente / casi nunca)
+8. ¿Ha sufrido o presenciado acoso, robo u otro incidente? (sí / no)
+¿Qué medios usa? (bus urbano / Metro / Trolebús / 
+Ecovía
+ / otros)
+9. ¿Usaría un botón de pánico que avise a sus contactos? (sí / tal vez / no)
+¿Cómo decide qué bus tomar? (conozco / pregunto / app de mapas / otro)
+10. ¿Qué forma de pago preferiría? (efectivo / QR / NFC / tarjeta / suscripción)
+¿Ha tenido dificultades para saber qué combinación tomar? (nunca / a veces /
+11. ¿Pagaría una suscripción mensual si fuera más barata que pagar por viaje? (sí / tal vez / no) 
+frecuentemente)
+12. ¿Qué funciones le gustaría que tuviera la aplicación? (abierta)
+¿Cuántos trasbordos hace normalmente en un viaje?
+13. Edad, ocupación y zona donde vive (opcional, anonimizado).
+¿Cuánto gasta aproximadamente al mes en transporte público?
+Anexo B. Resumen de Formatos A1 a A4 (Editables adjuntos en 
+docs
+/
+)
+Anexo B. Resumen de Formatos A1 a A4 (Editables adjuntos en 
+docs
+/
+)
+Formato
+Contenido incluido en el archivo 
+.docx
+ editable
+Estado
+A1 · Ficha y Roles
+Datos del proyecto, corredor piloto, asignación de roles (Calixto, Diego, Emilio), canales y enlaces.
+Completo (
+pend
+. firma)
+A2 · Bitácora y Actas
+Bitácora 
+Sem
+. 1–16 + actas de Sprint 
+Planning
+, 
+Daily
+ (día 5), 
+Review
+ y Retrospectiva del Sprint 2.
+Completo (
+pend
+. firma)
+A3 · Registro Uso de IA
+Declaración honesta de uso de IA (UML, TDD, verificación financiera, fondos, maquetación) y correcciones del equipo.
+Completo (
+pend
+. firma)
+A4 · Cierre y Firmas
+Lista de verificación de los 7 ítems de la guía, inventario de archivos entregables y firmas de responsabilidad.
+Completo (
+pend
+. firma)
+Anexo C. Matriz de Trazabilidad Integral (Problema → RF → HU → Prueba)
+Anexo C. Matriz de Trazabilidad Integral (Problema → RF → HU → Prueba)
+Problema identificado
+RF / RNF asociados
+Historias de Usuario
+Casos de Uso / Verificación
+Rutas confusas y falta de información
+RF-01 a RF-07, RNF-01, RNF-02
+HU-01, HU-02, HU-05, HU-09, HU-12
+CU-01 / Prototipo pantallas 1–3
+Costo incierto del viaje
+RF-05, RF-08, RF-09, RN-01, RN-02
+HU-06, HU-07, HU-17
+CU-02 / 
+TDD 8/8 
+pass
+Inseguridad, acoso y violencia
+RF-13 a RF-16, RNF-04, RNF-10
+HU-03, HU-08, HU-11, HU-14
+CU-
+03..
+05 / Secuencia SMS
+Falta de canales de reporte
+RF-17 a RF-19, RF-21, RN-03
+HU-04, HU-15, HU-16
+CU-06, CU-10 / Pantalla 6
+Pago poco integrado
+RF-10, RF-22
+HU-13, HU-18 (Fase 2)
+CU-08 / Pantalla 5 (simulado)
+Calixto Carrera
+Product
+ 
+Owner
+ / QA y Doc.
+Diego 
+Pilataxi
+Scrum Master / 
+Backend
+ y LOPDP
+Emilio Sandoval
+Líder Técnico / 
+Frontend
+, UX y DevOps
+Calixto Carrera
+Product
+ 
+Owner
+ / QA y Doc.
+Diego 
+Pilataxi
+Scrum Master / 
+Backend
+ y LOPDP
+Emilio Sandoval
+Líder Técnico / 
+Frontend
+, UX y DevOps

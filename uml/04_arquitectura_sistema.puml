@@ -1,0 +1,39 @@
+@startuml
+title Arquitectura del Sistema — EnKeBuzBasBosVe
+skinparam componentStyle rectangle
+
+node "Dispositivo del Usuario" {
+  [App Web / PWA\n(React + Vite)] as UI
+  [Módulo Offline\n(Service Worker / SMS)] as Offline
+}
+
+cloud "Servicios Externos" {
+  [OpenStreetMap /\nLeaflet Tiles] as OSM
+  [Gateway SMS / Push\n(Twilio / FCM)] as SMS
+  [Pasarela de Pagos\n(Simulada / Futura)] as Pay
+}
+
+node "Servidor Cloud (VPS / Docker)" {
+  [Proxy HTTPS\n(Nginx + TLS 1.3)] as Proxy
+  [API REST\n(Node.js + Express)] as API
+  [Motor de Rutas y\nTransbordos (Dijkstra)] as Router
+  [Motor de Tarifas\n(Modelos A/B/C/D)] as Fare
+  [Servicio de Seguridad\ny Moderación] as Sec
+}
+
+database "PostgreSQL 16\n+ PostGIS" as DB
+
+UI --> Proxy : HTTPS / JSON (JWT)
+UI --> OSM : Teselas de mapa
+UI --> Offline : Respaldo sin datos
+Offline --> SMS : SMS de pánico (Premium)
+Proxy --> API
+API --> Router
+API --> Fare
+API --> Sec
+Router --> DB : Paradas, rutas y grafos
+Fare --> DB : Parámetros tarifarios (RN-01)
+Sec --> DB : Usuarios, reportes, alertas cifradas
+Sec --> SMS : Notificaciones push / SMS
+API --> Pay : Token QR simulado (MVP)
+@enduml

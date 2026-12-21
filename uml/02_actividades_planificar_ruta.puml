@@ -1,0 +1,37 @@
+@startuml
+title Diagrama de Actividades — Planificación de ruta, costo y seguridad
+start
+:Usuario ingresa origen y destino\n(texto, selección en mapa o GPS);
+if (¿Datos válidos y dentro del corredor piloto?) then (Sí)
+  :Consultar grafo de rutas,\nparadas y transbordos;
+  :Calcular opciones (bus, Metro,\nTrolebús, Ecovía);
+  :Aplicar motor de tarifas vigente\n(RN-01 / RN-02);
+  if (¿Existen alertas comunitarias\nactivas en algún tramo?) then (Sí)
+    :Adjuntar advertencia de seguridad\no desvío a la opción afectada;
+  else (No)
+    :Marcar ruta sin alertas recientes;
+  endif
+  :Mostrar mínimo 2 alternativas con\ntiempo, transbordos y costo estimado;
+  :Usuario ordena/filtra y selecciona\nla opción preferida;
+  if (¿Desea generar QR de pago\nsimulado?) then (Sí)
+    :Generar código QR temporal\ncon id de ruta y tarifa;
+  else (No)
+    :Continuar sin pago digital;
+  endif
+  if (¿Desea iniciar viaje con\nseguimiento de seguridad?) then (Sí)
+    :Activar monitoreo de sesión\n(consentimiento LOPDP);
+    if (¿Activa botón de pánico?) then (Sí)
+      :Enviar ubicación y datos del bus\na contacto(s) de confianza;
+      if (¿Hay conexión de datos?) then (Sí)
+        :Transmitir alerta vía HTTPS;
+      else (No)
+        :Activar respaldo por SMS (RNF-10);
+      endif
+    endif
+    :Al finalizar viaje, anonimizar\no eliminar ubicación (RNF-04);
+  endif
+else (No)
+  :Mostrar mensaje de cobertura\ny sugerir zona piloto Parque Inglés - La Marín;
+endif
+stop
+@enduml

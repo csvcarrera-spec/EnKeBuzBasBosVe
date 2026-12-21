@@ -1,0 +1,52 @@
+@startuml
+title Diagrama de Casos de Uso — EnKeBuzBasBosVe (Quito)
+left to right direction
+skinparam packageStyle rectangle
+skinparam actorStyle awesome
+
+actor "Pasajero /\nCiudadano" as Pasajero
+actor "Usuario\nPremium" as Premium
+actor "Contacto de\nConfianza" as Contacto
+actor "Administrador" as Admin
+actor "Pasarela de Pagos\n(Simulada / Futura)" as Pasarela
+
+Pasajero <|-- Premium
+
+rectangle "EnKeBuzBasBosVe (MVP + Fase 2)" {
+  usecase "CU-01: Buscar ruta\ncon transbordos" as CU01
+  usecase "CU-02: Consultar costo\nestimado del viaje" as CU02
+  usecase "CU-03: Activar botón\nde pánico (básico)" as CU03
+  usecase "CU-04: Activar alerta\ncon respaldo SMS" as CU04
+  usecase "CU-05: Compartir viaje\nen tiempo real" as CU05
+  usecase "CU-06: Reportar incidente\ny ver alertas" as CU06
+  usecase "CU-07: Calificar ruta\nu operadora" as CU07
+  usecase "CU-08: Generar QR de\npago simulado" as CU08
+  usecase "CU-09: Gestionar rutas,\nparadas y tarifas" as CU09
+  usecase "CU-10: Moderar reportes\nde usuarios" as CU10
+  usecase "CU-11: Simular modelos\ntarifarios (A/B/C/D)" as CU11
+  usecase "CU-12: Gestionar cuenta\ny contactos de confianza" as CU12
+}
+
+Pasajero --> CU01
+Pasajero --> CU03
+Pasajero --> CU06
+Pasajero --> CU07
+Pasajero --> CU08
+Pasajero --> CU12
+
+Premium --> CU04
+Premium --> CU05
+
+CU01 ..> CU02 : <<include>>
+CU03 ..> CU12 : <<include>>
+CU04 ..> CU03 : <<extend>>
+CU08 ..> Pasarela : <<interact>>
+
+CU03 --> Contacto : envía ubicación
+CU04 --> Contacto : envía SMS respaldo
+CU05 --> Contacto : enlace en vivo
+
+Admin --> CU09
+Admin --> CU10
+Admin --> CU11
+@enduml

@@ -1,0 +1,33 @@
+@startuml
+title Diagrama de Secuencia — Activación del Botón de Pánico con Respaldo SMS (HU-03 / RN-04 / RN-05)
+autonumber
+actor "Pasajero" as U
+participant "App Móvil / Web" as App
+participant "API Gateway\n(HTTPS)" as API
+participant "Servicio de\nSeguridad" as Sec
+database "PostgreSQL\n+ PostGIS" as DB
+participant "Proveedor SMS\n/ Push" as Notif
+actor "Contacto de\nConfianza" as C
+
+U -> App : Presiona botón de pánico (mantener 2s)
+App -> App : Muestra confirmación rápida\n(evita falsa alarma)
+U -> App : Confirma emergencia
+App -> App : Obtiene coordenadas GPS y\nplaca/QR del bus (si existe)
+
+alt Con conexión de datos móvil / Wi-Fi
+  App -> API : POST /api/v1/alertas (JWT, lat, lng, busId)
+  API -> Sec : Validar sesión y consentimiento (LOPDP)
+  Sec -> DB : Guardar alerta cifrada y consultar\ncontactos autorizados (RN-04)
+  DB --> Sec : Lista de contactos registrados
+  Sec -> Notif : Enviar push + enlace de ubicación en vivo
+  Notif --> C : Alerta: "Emergencia + mapa + busId"
+  Sec --> API : 201 Created (alertaId, timestamp)
+  API --> App : Confirmación enviada (< 10 s)
+else Sin conexión de datos (RNF-10)
+  App -> Notif : Enviar SMS local con coordenadas\ny datos del bus (Plan Premium)
+  Notif --> C : SMS de emergencia con enlace geo
+  App -> App : Encolar registro para sincronizar\nal recuperar conexión
+end
+
+Note over App, DB : Al cancelar o cerrar el viaje,\nlos datos de ubicación se anonimizan o eliminan (RNF-04 / RN-05).
+@enduml
